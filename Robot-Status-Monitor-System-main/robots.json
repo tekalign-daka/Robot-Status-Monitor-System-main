@@ -1,0 +1,23 @@
+[
+  {
+    "id": "R1",
+    "battery": 62,
+    "temperature": 45,
+    "status": "active",
+    "last_seen": "2026-04-18T10:15:00Z"
+  },
+  {
+    "id": "R2",
+    "battery": 34,
+    "temperature": 74,
+    "status": "idle",
+    "last_seen": "2026-04-18T10:14:40Z"
+  },
+  {
+    "id": "R3",
+    "battery": 81,
+    "temperature": 83,
+    "status": "error",
+    "last_seen": "2026-04-18T10:14:55Z"
+  }
+]
